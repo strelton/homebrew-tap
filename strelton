@@ -1,0 +1,26 @@
+#!/bin/bash
+# strelton command line placeholder.
+
+VERSION="0.0.1"
+
+case "$1" in
+  --version|-v)
+    echo "strelton $VERSION"
+    ;;
+  --help|-h|"")
+    cat <<'EOF'
+strelton — error tracking and application monitoring
+
+Usage:
+  strelton --version    print the installed version
+  strelton --help       show this message
+
+This is a placeholder release that reserves the name. The first real
+release will ship under the same command.
+EOF
+    ;;
+  *)
+    echo "strelton: unknown option '$1' (try --help)" >&2
+    exit 1
+    ;;
+esac
